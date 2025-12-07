@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "42696628998",
+    "project_id": "mindset-694cf",
+    "storage_bucket": "mindset-694cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42696628998:android:2b37aa838155a324f15c87",
+        "android_client_info": {
+          "package_name": "com.example.forms_validation"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "42696628998-q029lsk0t6e1ecmqf9t0hc5c3pp33vbs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD79URYXnjCZxlsS-uzmGjc3TcZ7sBKq80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "42696628998-q029lsk0t6e1ecmqf9t0hc5c3pp33vbs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "42696628998-o6clrnol8u9hi9esu0t9vh4n0sijlv12.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mindsetFirebase"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
